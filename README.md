@@ -1,8 +1,8 @@
-<img src="assets/banner.png" width="100%" alt="Hey, I'm muran. Product mind, builder spirit.">
+<img src="assets/banner.png" width="100%" alt="Hey, I'm muran. I build things I want to use.">
 
-I plan products for a living. When the tool I want doesn't exist, I build it with AI.
+I'm a product planner who enjoys building tools with AI.
 
-서비스 기획이 본업이고, 쓰고 싶은 게 없으면 AI와 같이 직접 만듭니다.
+서비스 기획자로 일하며, 평소 필요했던 도구를 AI로 직접 만들어 보고 있습니다.
 
 ### What I made
 
